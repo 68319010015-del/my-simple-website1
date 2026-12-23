@@ -4,6 +4,8 @@ body {
 }
 h1 {
     color: #007bff;
+}
+button {
     background-color: #28a745;
     color: #fff;
     border: none;
